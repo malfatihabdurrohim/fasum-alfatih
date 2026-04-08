@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "977275774920",
+    "project_id": "fasum-alfatih",
+    "storage_bucket": "fasum-alfatih.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977275774920:android:c9df14933213f4b97342fd",
+        "android_client_info": {
+          "package_name": "com.example.fasum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB34DDHISQAa3y_ZbfYE0un3t1nqpAMrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977275774920:android:7989d684a90abba97342fd",
+        "android_client_info": {
+          "package_name": "com.example.fasum_alfatih"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB34DDHISQAa3y_ZbfYE0un3t1nqpAMrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
